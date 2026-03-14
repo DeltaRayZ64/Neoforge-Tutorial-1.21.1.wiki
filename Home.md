@@ -1,0 +1,3 @@
+Welcome to the Neoforge-Tutorial-1.21.1 wiki!
+
+There is nothing to see here...
